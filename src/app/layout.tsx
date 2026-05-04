@@ -17,6 +17,8 @@ export const metadata: Metadata = {
   description: "Modern doorstep phone repair landing page.",
 };
 
+import { WhatsAppFloat } from "@/components/ui/WhatsAppFloat";
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -24,7 +26,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${inter.variable} ${outfit.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        {children}
+        <WhatsAppFloat />
+      </body>
     </html>
   );
 }

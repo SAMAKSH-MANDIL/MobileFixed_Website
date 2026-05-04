@@ -7,14 +7,14 @@ import { Button } from "@/components/ui/Button";
 
 export function HeroSection() {
   return (
-    <section className="relative w-full overflow-hidden bg-white">
+    <section className="relative w-full overflow-hidden bg-white mt-15">
       {/* Mobile layout */}
-      <div className="md:hidden bg-[#f3f4f8] px-4 pt-6">
+      <div className="md:hidden bg-[#f3f4f8] px-4 pt-2">
         <div className="mx-auto max-w-sm text-center">
           <p className="text-[11px] text-slate-500 font-medium mb-3">
             Expert Technician • 1-Year Warranty • Waterproof Sealed
           </p>
-          <h1 className="text-4xl font-bold tracking-tight text-slate-800 leading-[1.1] font-outfit">
+          <h1 className="text-3xl font-bold tracking-tight text-slate-800 leading-[1.1] font-outfit">
             India&apos;s <span className="text-[#5c51d6]">Fastest</span>
             <br />
             <span className="text-[#5c51d6]">Doorstep</span> Phone
@@ -34,7 +34,7 @@ export function HeroSection() {
         </div>
         <div className="relative mx-auto h-[220px] w-full max-w-sm overflow-hidden">
           <Image
-            src="/placeholders/hero.png"
+            src="/placeholders/herosection.png"
             alt="Mobile Fixed technician helping customer"
             fill
             priority
@@ -46,7 +46,7 @@ export function HeroSection() {
       {/* Tablet/Desktop layout */}
       <div className="relative hidden w-full md:block">
         <Image
-          src="/placeholders/hero.png"
+          src="/placeholders/herosection.png"
           alt="Hero Background"
           width={1920}
           height={1080}
@@ -54,10 +54,10 @@ export function HeroSection() {
           className="w-full h-auto object-contain opacity-100"
         />
 
-        <div className="absolute inset-0 pt-3 sm:pt-6 md:pt-10 lg:pt-16 px-4 sm:px-6 md:pl-10 lg:pl-20">
+        <div className="absolute inset-0 pt-2 sm:pt-4 md:pt-6 lg:pt-10 px-4 sm:px-6 md:pl-10 lg:pl-20">
           <div className="max-w-[85%] sm:max-w-2xl lg:max-w-3xl space-y-4 sm:space-y-6 md:space-y-8 animate-in fade-in slide-in-from-left-8 duration-1000">
             <div className="space-y-4">
-              <h1 className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-slate-800 leading-[1.1] font-outfit">
+              <h1 className="text-xl sm:text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight text-slate-800 leading-[1.1] font-outfit">
                 India&apos;s <span className="text-[#5c51d6]">Fastest</span>
                 <br />
                 <span className="text-[#5c51d6]">Doorstep</span> Phone <br />
