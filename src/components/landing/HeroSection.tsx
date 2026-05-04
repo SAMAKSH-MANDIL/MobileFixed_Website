@@ -9,9 +9,9 @@ export function HeroSection() {
   return (
     <section className="relative w-full overflow-hidden bg-white mt-15">
       {/* Mobile layout */}
-      <div className="md:hidden bg-[#f3f4f8] px-4 pt-2">
+      <div className="md:hidden bg-[#f3f4f8] px-4 pt-7">
         <div className="mx-auto max-w-sm text-center">
-          <p className="text-[11px] text-slate-500 font-medium mb-3">
+          <p className="text-[11px] text-slate-500 font-medium mb-2">
             Expert Technician • 1-Year Warranty • Waterproof Sealed
           </p>
           <h1 className="text-3xl font-bold tracking-tight text-slate-800 leading-[1.1] font-outfit">

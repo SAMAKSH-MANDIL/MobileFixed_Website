@@ -22,7 +22,7 @@ export function Navbar() {
                   alt="Mobile Fixed Logo"
                   width={350}
                   height={150}
-                  className="h-14 sm:h-18 md:h-22 w-auto object-contain transition-transform hover:scale-105 mix-blend-screen"
+                  className="h-20 sm:h-18 md:h-22 w-auto object-contain transition-transform hover:scale-105 mix-blend-screen"
                   priority
                 />
               </Link>

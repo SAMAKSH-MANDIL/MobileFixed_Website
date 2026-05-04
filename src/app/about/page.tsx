@@ -14,7 +14,7 @@ export default function AboutPage() {
 
       <main>
         {/* Section 1: Hero (Matching the provided reference image) */}
-        <section className="relative pt-16 sm:pt-20 pb-20 sm:pb-32 bg-[#eeecf9] overflow-hidden">
+        <section className="relative pt-28 sm:pt-20 pb-20 sm:pb-32 bg-[#eeecf9] overflow-hidden">
           <Container>
             <div className="max-w-4xl space-y-6 sm:space-y-8 animate-in fade-in slide-in-from-left-8 duration-1000 pl-1 sm:pl-4 md:pl-8 relative z-10">
               <div className="space-y-4">
